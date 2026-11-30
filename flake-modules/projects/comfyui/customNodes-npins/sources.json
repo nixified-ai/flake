@@ -11,10 +11,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "4.4.3",
-      "revision": "5ebe39d7861a61fd975f8c0d46d906ee35080f67",
-      "url": "https://api.github.com/repos/Comfy-Org/ComfyUI-Manager/tarball/refs/tags/4.4.3",
-      "hash": "sha256-ripLJLEoxeL2UN3PG48cM4q8TE6R+c3540FdG9MATqw="
+      "version": "4.5",
+      "revision": "0f33b215886f3cbb6a9aea8f812709392d35e80d",
+      "url": "https://api.github.com/repos/Comfy-Org/ComfyUI-Manager/tarball/refs/tags/4.5",
+      "hash": "sha256-gUgLxakoPDR4VJ9zQYXIbIqR/sAROljnUQM2K3mgTys="
     },
     "comfyui-adv-clip-emb": {
       "type": "Git",
@@ -366,9 +366,9 @@
       },
       "branch": "Main",
       "submodules": false,
-      "revision": "e136e628d0113985afb8cf0a15e53af33e95bf11",
-      "url": "https://github.com/ltdrdata/ComfyUI-Impact-Pack/archive/e136e628d0113985afb8cf0a15e53af33e95bf11.tar.gz",
-      "hash": "sha256-LIb7KmnF3ryJ8IEGSa/yRTLH+cSd0jjVWTfx3ORFRcY="
+      "revision": "2a1e587397b99e9f71684d4969db0a8621c698a8",
+      "url": "https://github.com/ltdrdata/ComfyUI-Impact-Pack/archive/2a1e587397b99e9f71684d4969db0a8621c698a8.tar.gz",
+      "hash": "sha256-/NDvSgv62N6iPo/0UuagmIk9YgHkAQ8wZ6MhafNZsic="
     },
     "comfyui-impact-subpack": {
       "type": "Git",
@@ -405,9 +405,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "1ba3df279c2b8be91f1f0b372c64e2ac19876bf9",
-      "url": "https://github.com/ltdrdata/ComfyUI-Inspire-Pack/archive/1ba3df279c2b8be91f1f0b372c64e2ac19876bf9.tar.gz",
-      "hash": "sha256-kDptbbSd48Ub0kj48KUGNVnrVEXD18UXUqGEW6bMftk="
+      "revision": "2f36f941076d29155b3b73b1b4f2b97a1aae61b1",
+      "url": "https://github.com/ltdrdata/ComfyUI-Inspire-Pack/archive/2f36f941076d29155b3b73b1b4f2b97a1aae61b1.tar.gz",
+      "hash": "sha256-pDMItmcuwLzLWttwdkBfHVrJkpfQebm1aEho/gn1FcM="
     },
     "comfyui-int8-fast": {
       "type": "Git",

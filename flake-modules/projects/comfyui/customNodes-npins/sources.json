@@ -249,9 +249,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "77f0952c49ab7e907de46f7d9d05cdce03fdc750",
-      "url": "https://github.com/Acly/comfyui-tooling-nodes/archive/77f0952c49ab7e907de46f7d9d05cdce03fdc750.tar.gz",
-      "hash": "sha256-L7+aUIq/6YWLzQAKTnTsrsn4/VgkRDTIvE0rQTTrp1U="
+      "revision": "4d5ee9add6f7775085d868f079a9cdfdcf1382c2",
+      "url": "https://github.com/Acly/comfyui-tooling-nodes/archive/4d5ee9add6f7775085d868f079a9cdfdcf1382c2.tar.gz",
+      "hash": "sha256-nLa5Omwzt0Ytl2HUhKKpUtWgozekddUkUwLHQwwYFcE="
     },
     "comfyui-florence2": {
       "type": "Git",
@@ -366,9 +366,9 @@
       },
       "branch": "Main",
       "submodules": false,
-      "revision": "b3c88bdb898d3e4658378db7f83423a3191b0e2f",
-      "url": "https://github.com/ltdrdata/ComfyUI-Impact-Pack/archive/b3c88bdb898d3e4658378db7f83423a3191b0e2f.tar.gz",
-      "hash": "sha256-CruKwsdKH8/f9crfEbEm+rYHprgR7q/w7o/5Bxnit2I="
+      "revision": "7185cc86a2552fbc2b50f5d1161c8396055474e6",
+      "url": "https://github.com/ltdrdata/ComfyUI-Impact-Pack/archive/7185cc86a2552fbc2b50f5d1161c8396055474e6.tar.gz",
+      "hash": "sha256-IyZPI9Iu6U33+9O0rj6Q4YPZsitbG4Y3tY2bcEAXphg="
     },
     "comfyui-impact-subpack": {
       "type": "Git",
@@ -405,9 +405,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "1bb70ce2f81ce6ee28cb39f78ebcc980d22ec1bc",
-      "url": "https://github.com/ltdrdata/ComfyUI-Inspire-Pack/archive/1bb70ce2f81ce6ee28cb39f78ebcc980d22ec1bc.tar.gz",
-      "hash": "sha256-YJW0xCKlx8mqYNpFouQNGEIl/gLKZW43B2s6Gn1PMAU="
+      "revision": "74cd563d604f86e6c40bc82f8103291ed8013eac",
+      "url": "https://github.com/ltdrdata/ComfyUI-Inspire-Pack/archive/74cd563d604f86e6c40bc82f8103291ed8013eac.tar.gz",
+      "hash": "sha256-nzGCnZhyVNtITw0+chmTDflRGBQyJVr/4yPv6JhijBE="
     },
     "comfyui-int8-fast": {
       "type": "Git",
@@ -470,9 +470,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "3775437db9f8ab0cca54d1afc79d589a9a27feb7",
-      "url": "https://github.com/kijai/ComfyUI-KJNodes/archive/3775437db9f8ab0cca54d1afc79d589a9a27feb7.tar.gz",
-      "hash": "sha256-39IMVHnFM33Og9/obk+QP1wUzUMDQgn8r+xURm27O6s="
+      "revision": "bd3d392c112b399e434b4c7a769948f8425517d1",
+      "url": "https://github.com/kijai/ComfyUI-KJNodes/archive/bd3d392c112b399e434b4c7a769948f8425517d1.tar.gz",
+      "hash": "sha256-n1N6J4XHnoiAVQEepiM1pKbPEKYuv07M6bksbzcpyag="
     },
     "comfyui-last-frame-extractor": {
       "type": "Git",
@@ -509,9 +509,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "51ee6a999bb0f3bb0ab488f5a37dbbd28d3c60b1",
-      "url": "https://github.com/chflame163/ComfyUI_LayerStyle_Advance/archive/51ee6a999bb0f3bb0ab488f5a37dbbd28d3c60b1.tar.gz",
-      "hash": "sha256-4ICVooHHoa2j1koVfuIu5A+pAAA/HWHd467CHTlnjF8="
+      "revision": "ffc35d0ff3121dc59493ab4206e07c4cdc39af4b",
+      "url": "https://github.com/chflame163/ComfyUI_LayerStyle_Advance/archive/ffc35d0ff3121dc59493ab4206e07c4cdc39af4b.tar.gz",
+      "hash": "sha256-hZ0ynTFM5U/0BsyjqYWOKJfQQGDu19HTePcpe/ZuFuQ="
     },
     "comfyui-llm-party": {
       "type": "Git",
@@ -691,9 +691,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "9f80fab61fa9565b0f2bfb1a8a06a077c2bf8f90",
-      "url": "https://gitlab.com/api/v4/projects/pixaroma%2Fcomfyui-pixaroma/repository/archive.tar.gz?sha=9f80fab61fa9565b0f2bfb1a8a06a077c2bf8f90",
-      "hash": "sha256-ZZg0LKFehV+apo3z37DLcLaYZR7Hj1Vr2DENN625Nyg="
+      "revision": "105f485dc3cf345c3bf26ab9837c6c295276a883",
+      "url": "https://gitlab.com/api/v4/projects/pixaroma%2Fcomfyui-pixaroma/repository/archive.tar.gz?sha=105f485dc3cf345c3bf26ab9837c6c295276a883",
+      "hash": "sha256-j0XOsIBM8jQ0vXZG5zOKSyuJsvTNqe6+HoHKGz/fvRY="
     },
     "comfyui-pythongosssss-custom-scripts": {
       "type": "Git",
@@ -808,9 +808,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "6d1f2f8038ac9efd98cce395d1456d60e4ba2354",
-      "url": "https://github.com/KLL535/ComfyUI_Simple_Qwen3-VL-gguf/archive/6d1f2f8038ac9efd98cce395d1456d60e4ba2354.tar.gz",
-      "hash": "sha256-CtEMT4SVbaWXI7CYFBX6/O14iBtLwy9JxMruFcEHGHE="
+      "revision": "9aaf4f20b274dafc1970e994136d635338437e39",
+      "url": "https://github.com/KLL535/ComfyUI_Simple_Qwen3-VL-gguf/archive/9aaf4f20b274dafc1970e994136d635338437e39.tar.gz",
+      "hash": "sha256-xvuitLmngVwnOhdIHWpz8z8cY53t+QSC8EPrWvm1DPQ="
     },
     "comfyui-tiled-diffusion": {
       "type": "Git",

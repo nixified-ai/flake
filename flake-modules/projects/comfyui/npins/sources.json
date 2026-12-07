@@ -60,9 +60,9 @@
       "type": "PyPi",
       "name": "comfyui-frontend-package",
       "version_upper_bound": null,
-      "version": "1.61.13",
-      "url": "https://files.pythonhosted.org/packages/96/5e/a26fa06abd10d053cf8fe4e888d85dc5f3c59f791caa7a8dea8c20565a3e/comfyui_frontend_package-1.61.13.tar.gz",
-      "hash": "sha256-5tvBu0gMq6YRAgXpACago03Dal8WS2PeeqOJTb6uwyE="
+      "version": "1.61.15",
+      "url": "https://files.pythonhosted.org/packages/dd/8a/1b5521852e86c3f5cd60dabc641a8362d7a38ec07fc4c879b19ec5a83c96/comfyui_frontend_package-1.61.15.tar.gz",
+      "hash": "sha256-9uQVi9rOTWcsJIBwSTpuwsd2WpeVv5ipMf+e3xx7q2g="
     },
     "comfyui-workflow-templates": {
       "type": "PyPi",

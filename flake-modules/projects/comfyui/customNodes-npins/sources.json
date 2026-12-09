@@ -11,10 +11,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "4.5",
-      "revision": "0f33b215886f3cbb6a9aea8f812709392d35e80d",
-      "url": "https://api.github.com/repos/Comfy-Org/ComfyUI-Manager/tarball/refs/tags/4.5",
-      "hash": "sha256-gUgLxakoPDR4VJ9zQYXIbIqR/sAROljnUQM2K3mgTys="
+      "version": "4.6",
+      "revision": "e13b7d6ab5dd88f67feaacef38bf2b253de74173",
+      "url": "https://api.github.com/repos/Comfy-Org/ComfyUI-Manager/tarball/refs/tags/4.6",
+      "hash": "sha256-2UJQ4zjWMpjNB94I4KVCzh1NCJqbESjc5ppafVMD1Mk="
     },
     "comfyui-adv-clip-emb": {
       "type": "Git",

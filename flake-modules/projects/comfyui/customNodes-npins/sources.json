@@ -340,9 +340,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "d16329b1a228b572656cd477f0300d7e649c7ba8",
-      "url": "https://github.com/huchukato/ComfyUI-HuggingFace/archive/d16329b1a228b572656cd477f0300d7e649c7ba8.tar.gz",
-      "hash": "sha256-F0QU+rk+1bzTlJyvxu9UU6JltjNzIKTpc9HBZBs0H1M="
+      "revision": "a918e110d6e7fcb2d3d337f80eb563bec72d47c6",
+      "url": "https://github.com/huchukato/ComfyUI-HuggingFace/archive/a918e110d6e7fcb2d3d337f80eb563bec72d47c6.tar.gz",
+      "hash": "sha256-RVufyMZuov2UHXt8WjY/hNYbdbqGWgefFW7XikQ7+6k="
     },
     "comfyui-ib-customnodes": {
       "type": "Git",
@@ -366,9 +366,9 @@
       },
       "branch": "Main",
       "submodules": false,
-      "revision": "ae36fec6354d32a4d609e7b4c632646f0104ca2b",
-      "url": "https://github.com/ltdrdata/ComfyUI-Impact-Pack/archive/ae36fec6354d32a4d609e7b4c632646f0104ca2b.tar.gz",
-      "hash": "sha256-B7gNO+vXvOvmiJ+y2fRFQpB4u1Dxz58sfy49j0BjZRc="
+      "revision": "e69b580e692c565423efb0865192e10f33d155d8",
+      "url": "https://github.com/ltdrdata/ComfyUI-Impact-Pack/archive/e69b580e692c565423efb0865192e10f33d155d8.tar.gz",
+      "hash": "sha256-rC55Qx14MQdo6by8Go7+tmt7uBcYuxKxpde+1lCeg3k="
     },
     "comfyui-impact-subpack": {
       "type": "Git",
@@ -470,9 +470,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "7e3db9e2f50d5ac05dfe1d317fdd8baaf10c6365",
-      "url": "https://github.com/kijai/ComfyUI-KJNodes/archive/7e3db9e2f50d5ac05dfe1d317fdd8baaf10c6365.tar.gz",
-      "hash": "sha256-llnCtVO1YkvU1vsD4m7vlVKchK5ZAVNQfPZrhSq4BCc="
+      "revision": "2a64f592a9b27166642527dd42f759bc73431286",
+      "url": "https://github.com/kijai/ComfyUI-KJNodes/archive/2a64f592a9b27166642527dd42f759bc73431286.tar.gz",
+      "hash": "sha256-PQDwFb/6KFMZyi+4iQ2SO4vqJpua8+IGWDwYitMbjYg="
     },
     "comfyui-last-frame-extractor": {
       "type": "Git",
@@ -769,9 +769,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "a267bf5221fad8ecd7ac874b95166c6515bdcb7e",
-      "url": "https://github.com/huchukato/ComfyUI-RIFE-TensorRT-Auto/archive/a267bf5221fad8ecd7ac874b95166c6515bdcb7e.tar.gz",
-      "hash": "sha256-QSdSV0TRVTt+8YO9pO1jSmcApVneCEYa+Zs66W2QuAM="
+      "revision": "613508ec49689b7075bccbeb39dbb816478cefd6",
+      "url": "https://github.com/huchukato/ComfyUI-RIFE-TensorRT-Auto/archive/613508ec49689b7075bccbeb39dbb816478cefd6.tar.gz",
+      "hash": "sha256-ZVQWexnsx5pHl3565lMVnuFjGmxjrsOdV/HaVPhMNIo="
     },
     "comfyui-sdxl-prompt-styler": {
       "type": "Git",

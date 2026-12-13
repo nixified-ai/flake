@@ -4,6 +4,7 @@
   lib,
   stdenv,
   autoPatchelfHook,
+  addDriverRunpath,
   libx11,
   libxext,
   libxcb,
@@ -37,4 +38,18 @@ python3Packages.buildPythonPackage rec {
     libxext
     libxcb
   ];
+
+  # ANGLE statically links the Vulkan loader, which looks for the driver's ICD
+  # manifests in XDG_DATA_DIRS. Without them, it fails with
+  # VK_ERROR_INCOMPATIBLE_DRIVER.
+  postInstall = ''
+    cat >> $out/${python3Packages.python.sitePackages}/comfy_angle/__init__.py <<EOF
+
+    os.environ["XDG_DATA_DIRS"] = os.pathsep.join(
+        [os.environ.get("XDG_DATA_DIRS") or "/usr/local/share:/usr/share", "${addDriverRunpath.driverLink}/share"]
+    )
+    EOF
+  '';
+
+  pythonImportsCheck = [ "comfy_angle" ];
 }

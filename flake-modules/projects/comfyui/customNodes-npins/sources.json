@@ -691,9 +691,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "00a38d3d1840d8667f3cb4afe301eb27a0c13935",
-      "url": "https://gitlab.com/api/v4/projects/pixaroma%2Fcomfyui-pixaroma/repository/archive.tar.gz?sha=00a38d3d1840d8667f3cb4afe301eb27a0c13935",
-      "hash": "sha256-5pH4IRf8uXuLGHpyzGqGKs0/ZD5UAhcirNGw1Js+4uM="
+      "revision": "7e9fe4943a4610b0805c1143630239aca8062183",
+      "url": "https://gitlab.com/api/v4/projects/pixaroma%2Fcomfyui-pixaroma/repository/archive.tar.gz?sha=7e9fe4943a4610b0805c1143630239aca8062183",
+      "hash": "sha256-H0ty8Q/IZTpfzqXrlK8StkKC7jfauqGIhlVtJdY92+E="
     },
     "comfyui-pythongosssss-custom-scripts": {
       "type": "Git",
@@ -808,9 +808,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "9aaf4f20b274dafc1970e994136d635338437e39",
-      "url": "https://github.com/KLL535/ComfyUI_Simple_Qwen3-VL-gguf/archive/9aaf4f20b274dafc1970e994136d635338437e39.tar.gz",
-      "hash": "sha256-xvuitLmngVwnOhdIHWpz8z8cY53t+QSC8EPrWvm1DPQ="
+      "revision": "44d897868e8c0f9a415922bdd7e0fa32c76c0c30",
+      "url": "https://github.com/KLL535/ComfyUI_Simple_Qwen3-VL-gguf/archive/44d897868e8c0f9a415922bdd7e0fa32c76c0c30.tar.gz",
+      "hash": "sha256-k+iayDJjO0xQ0xfLd2ScaQOKK/o4kcs9aKoL3H4ICpI="
     },
     "comfyui-tiled-diffusion": {
       "type": "Git",

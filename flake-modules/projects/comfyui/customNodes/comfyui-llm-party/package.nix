@@ -67,6 +67,7 @@ finalAttrs: previousAttrs: {
     langchain-ollama
     timm
     aisuite
+    nest-asyncio2
   ];
 
   dontBuild = true;
@@ -132,6 +133,11 @@ finalAttrs: previousAttrs: {
         sed -i 's/install_portaudio()/pass/' __init__.py || true
         sed -i 's/install_llama(system_info)/pass/' __init__.py || true
         sed -i 's/check_and_uninstall_websocket()/pass/' __init__.py || true
+
+        # nest_asyncio 1.6.0 breaks asyncio.current_task() / asyncio.wait_for() on Python 3.14
+        # by replacing C Task with _PyTask, crashing ComfyUI's async prompt_worker_loop.
+        # Use nest_asyncio2 which preserves Python 3.14 task tracking.
+        sed -i 's/^import nest_asyncio$/import nest_asyncio2 as nest_asyncio/' custom_tool/mcp_cli.py
         
         # Remove optional nodes that crash the test
         rm -f custom_tool/browser.py custom_tool/movie_editor.py custom_tool/discord_bot.py custom_tool/discord_monitor.py custom_tool/feishu_send_msg.py custom_tool/feishu_download.py custom_tool/feishu_download_img.py custom_tool/feishu_get_history_msg.py custom_tool/GOT-OCR2.py custom_tool/Moderation.py custom_tool/stt.py custom_tool/red_book_text_persona.py custom_tool/example_tool.py custom_tool/url2image.py custom_tool/easyocr_function.py custom_tool/openai_ebd.py custom_tool/extra_parameters.py custom_tool/whisper_party.py custom_tool/file_online_delete.py custom_tool/custom_format.py custom_tool/load_redis.py custom_tool/text2json.py custom_tool/html2img.py custom_tool/arxiv.py custom_tool/fish_audio.py custom_tool/ebd_tool.py custom_tool/open_web.py custom_tool/miniparty.py custom_tool/img_lora.py custom_tool/load_memo.py custom_tool/searxng.py custom_tool/image_hosting.py custom_tool/file_control_safe.py custom_tool/switcher.py custom_tool/interrupt.py custom_tool/mermaid2img.py custom_tool/md2html.py

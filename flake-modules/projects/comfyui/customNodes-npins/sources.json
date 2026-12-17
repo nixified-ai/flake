@@ -197,9 +197,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "c2655d2970d810d8a3d71deed204cdf416b66132",
-      "url": "https://github.com/Fannovel16/comfyui_controlnet_aux/archive/c2655d2970d810d8a3d71deed204cdf416b66132.tar.gz",
-      "hash": "sha256-2tU4yIuElGOkwtwhmgvWLr0hOe+n5vdosvTGqS9qRcU="
+      "revision": "31f5a0558a8453ba1305d5fc10b4f75ed8f82b7c",
+      "url": "https://github.com/Fannovel16/comfyui_controlnet_aux/archive/31f5a0558a8453ba1305d5fc10b4f75ed8f82b7c.tar.gz",
+      "hash": "sha256-RlP8qH4uXGEoNfEUXZfMRrtszfLiSJdH4B3bBKpN4cE="
     },
     "comfyui-crystools": {
       "type": "Git",
@@ -509,9 +509,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "ffc35d0ff3121dc59493ab4206e07c4cdc39af4b",
-      "url": "https://github.com/chflame163/ComfyUI_LayerStyle_Advance/archive/ffc35d0ff3121dc59493ab4206e07c4cdc39af4b.tar.gz",
-      "hash": "sha256-hZ0ynTFM5U/0BsyjqYWOKJfQQGDu19HTePcpe/ZuFuQ="
+      "revision": "f8865f6cc08437b27df56bba96d4c927ddc87153",
+      "url": "https://github.com/chflame163/ComfyUI_LayerStyle_Advance/archive/f8865f6cc08437b27df56bba96d4c927ddc87153.tar.gz",
+      "hash": "sha256-Uz45/BIvD9kG2sdtpxcUCZ/eHi180Z2dleGSBe0sge4="
     },
     "comfyui-llm-party": {
       "type": "Git",
@@ -808,9 +808,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "44d897868e8c0f9a415922bdd7e0fa32c76c0c30",
-      "url": "https://github.com/KLL535/ComfyUI_Simple_Qwen3-VL-gguf/archive/44d897868e8c0f9a415922bdd7e0fa32c76c0c30.tar.gz",
-      "hash": "sha256-k+iayDJjO0xQ0xfLd2ScaQOKK/o4kcs9aKoL3H4ICpI="
+      "revision": "e2872e6f300f36f034d27474a3d6ea01f556df30",
+      "url": "https://github.com/KLL535/ComfyUI_Simple_Qwen3-VL-gguf/archive/e2872e6f300f36f034d27474a3d6ea01f556df30.tar.gz",
+      "hash": "sha256-FSJVOfET8VHNbCRng/VFYF5RFdqIiBySmLJo2tqygI4="
     },
     "comfyui-tiled-diffusion": {
       "type": "Git",
@@ -925,9 +925,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "775ae691ecbab6a6d09a2c186f95d130cf8a10d3",
-      "url": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite/archive/775ae691ecbab6a6d09a2c186f95d130cf8a10d3.tar.gz",
-      "hash": "sha256-PmCH1DkVHi+qxXcNR7oo3763o68iBO+8hUka4WNE7NE="
+      "revision": "079c7abc852394afeec2f516696b13372e23fb35",
+      "url": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite/archive/079c7abc852394afeec2f516696b13372e23fb35.tar.gz",
+      "hash": "sha256-y2JcfKwl+U2kSW5YRR2QJvEa3Mip5WiO6a1UzjG6azA="
     },
     "comfyui-videoupscale-withmodel": {
       "type": "Git",

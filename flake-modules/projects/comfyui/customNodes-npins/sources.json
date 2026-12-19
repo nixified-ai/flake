@@ -223,9 +223,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "f141539dfea4e69ac742967d5380cf97d60c007d",
-      "url": "https://github.com/yolain/ComfyUI-Easy-Use/archive/f141539dfea4e69ac742967d5380cf97d60c007d.tar.gz",
-      "hash": "sha256-hfjyuuIkyH3sNn+lr+zR078iyv3zr1nWNnW2LoTdr7w="
+      "revision": "f552f400d00bd4d5f9b87fde72ec5759a7626a10",
+      "url": "https://github.com/yolain/ComfyUI-Easy-Use/archive/f552f400d00bd4d5f9b87fde72ec5759a7626a10.tar.gz",
+      "hash": "sha256-8hii6kChmYi3Wl8NGFeXufcZF559n5M81dp8UpePong="
     },
     "comfyui-essentials": {
       "type": "Git",
@@ -496,9 +496,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "653b30c06af3804e30010560d67bf78deadf4786",
-      "url": "https://github.com/chflame163/ComfyUI_LayerStyle/archive/653b30c06af3804e30010560d67bf78deadf4786.tar.gz",
-      "hash": "sha256-ZIsiWXaUiy99ehEAPkW1u62BLTMsaJBm1lc7hHJy8ng="
+      "revision": "51063f76d61af469e964a1d6b812f9099b69e5c3",
+      "url": "https://github.com/chflame163/ComfyUI_LayerStyle/archive/51063f76d61af469e964a1d6b812f9099b69e5c3.tar.gz",
+      "hash": "sha256-TqKfj3/EdI8hM4snKC9DFynId9fxcKKGE+tSxc5so3U="
     },
     "comfyui-layer-style-advance": {
       "type": "Git",
@@ -509,9 +509,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "f8865f6cc08437b27df56bba96d4c927ddc87153",
-      "url": "https://github.com/chflame163/ComfyUI_LayerStyle_Advance/archive/f8865f6cc08437b27df56bba96d4c927ddc87153.tar.gz",
-      "hash": "sha256-Uz45/BIvD9kG2sdtpxcUCZ/eHi180Z2dleGSBe0sge4="
+      "revision": "14f10f6c8cda9ab3f7747579b61186b61f10d5d6",
+      "url": "https://github.com/chflame163/ComfyUI_LayerStyle_Advance/archive/14f10f6c8cda9ab3f7747579b61186b61f10d5d6.tar.gz",
+      "hash": "sha256-03gbBC81jtfuoUX6pdxGO2LJ+Isw9T+A2uetEwa2DlA="
     },
     "comfyui-llm-party": {
       "type": "Git",
@@ -808,9 +808,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "e2872e6f300f36f034d27474a3d6ea01f556df30",
-      "url": "https://github.com/KLL535/ComfyUI_Simple_Qwen3-VL-gguf/archive/e2872e6f300f36f034d27474a3d6ea01f556df30.tar.gz",
-      "hash": "sha256-FSJVOfET8VHNbCRng/VFYF5RFdqIiBySmLJo2tqygI4="
+      "revision": "bb6e2e79c89ed6e3d8321fc7b9dfcedb7097a690",
+      "url": "https://github.com/KLL535/ComfyUI_Simple_Qwen3-VL-gguf/archive/bb6e2e79c89ed6e3d8321fc7b9dfcedb7097a690.tar.gz",
+      "hash": "sha256-fYPhslznjdtsjwLjwFSzRb5Q0gK9MTmkIudi2VdhLWM="
     },
     "comfyui-tiled-diffusion": {
       "type": "Git",

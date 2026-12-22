@@ -691,9 +691,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "d1cf7a546fe61cc4d869d8ce6d4b4314616d4d65",
-      "url": "https://gitlab.com/api/v4/projects/pixaroma%2Fcomfyui-pixaroma/repository/archive.tar.gz?sha=d1cf7a546fe61cc4d869d8ce6d4b4314616d4d65",
-      "hash": "sha256-VwopmuyGq9iIDDPiclPSaqSgwrqyr/PoDVXLWU80U8c="
+      "revision": "9f1c6f0eae109f89b7c2f751fe25e81d5a0ad1db",
+      "url": "https://gitlab.com/api/v4/projects/pixaroma%2Fcomfyui-pixaroma/repository/archive.tar.gz?sha=9f1c6f0eae109f89b7c2f751fe25e81d5a0ad1db",
+      "hash": "sha256-uz6H+uHsIHe8PsR5TcJ8PX2W5TQ3INEIpdnpIdWLxAw="
     },
     "comfyui-pythongosssss-custom-scripts": {
       "type": "Git",

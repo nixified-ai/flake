@@ -52,9 +52,9 @@
       "type": "PyPi",
       "name": "comfyui-embedded-docs",
       "version_upper_bound": null,
-      "version": "0.5.20",
-      "url": "https://files.pythonhosted.org/packages/a4/2b/f2e00e0bcc501c129a9b78658002454c044e0d792fd85d94c9382fb96c67/comfyui_embedded_docs-0.5.20.tar.gz",
-      "hash": "sha256-3AKjgMD2EvOderJI4BROlImm5MTR9AlmdzzGIJxMVQ0="
+      "version": "0.5.21",
+      "url": "https://files.pythonhosted.org/packages/13/93/addb5a7e4e211c598f531399a7946407dacaab6291552412b1b44a63cb9f/comfyui_embedded_docs-0.5.21.tar.gz",
+      "hash": "sha256-tIyYWTCpiNYf0XnbvMwiZiCZSUoBDYmpqINK4P5ZTCk="
     },
     "comfyui-frontend-package": {
       "type": "PyPi",
@@ -68,17 +68,17 @@
       "type": "PyPi",
       "name": "comfyui-workflow-templates",
       "version_upper_bound": null,
-      "version": "0.11.142",
-      "url": "https://files.pythonhosted.org/packages/78/15/8064e5aff2563a6eada2e0db3fa4d4f498a918d4aadf984294ffcc26dba1/comfyui_workflow_templates-0.11.142.tar.gz",
-      "hash": "sha256-65WxvRgc3IDy9BJQK6vQHZUqF3uWIeaATP70b9WsNqc="
+      "version": "0.11.144",
+      "url": "https://files.pythonhosted.org/packages/4d/12/54342daf1a1b5259a877a8cbd5f6673e6d8e562a5b7a2bcef3eb1aa87fea/comfyui_workflow_templates-0.11.144.tar.gz",
+      "hash": "sha256-iKGM/HOxyzxFEKFIfxm4zKRoj8kyl1NwIKwSOIhAoek="
     },
     "comfyui-workflow-templates-core": {
       "type": "PyPi",
       "name": "comfyui-workflow-templates-core",
       "version_upper_bound": null,
-      "version": "0.3.430",
-      "url": "https://files.pythonhosted.org/packages/16/91/7233740ff4b775f083945408b49e890b05ed0da4b2cebfd266388e13742a/comfyui_workflow_templates_core-0.3.430.tar.gz",
-      "hash": "sha256-Bo2ValnHMSndNC0U7te8YkmU6fRKIAr+lTimCNZ3Qpk="
+      "version": "0.3.432",
+      "url": "https://files.pythonhosted.org/packages/cd/d0/2a467c7418c2ca34cae33e6f8e5bd8a641ae3724071c315388f95b4d695b/comfyui_workflow_templates_core-0.3.432.tar.gz",
+      "hash": "sha256-ZzKh1e7gxRf0KyGI/snsaPyHdaY+Iz0K428DjzOtsio="
     },
     "comfyui-workflow-templates-media-api": {
       "type": "PyPi",

@@ -27,10 +27,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": true,
-      "version": "v0.2.44",
-      "revision": "ab8e3cb3656344814806ef58622389ffbe0dbedf",
+      "version": "v0.2.45",
+      "revision": "ad95d1c60679cc449d42258892885935eef7d591",
       "url": null,
-      "hash": "sha256-hYEzKKwXtAV9l7L6ZKeTObeW7KMlOpuSBq2xBl3dXAQ="
+      "hash": "sha256-206WAIqrzfCAzkTORFy6olCCQcNUf1UiC/I30DpnGGQ="
     },
     "comfyui": {
       "type": "GitRelease",
@@ -68,17 +68,17 @@
       "type": "PyPi",
       "name": "comfyui-workflow-templates",
       "version_upper_bound": null,
-      "version": "0.11.144",
-      "url": "https://files.pythonhosted.org/packages/4d/12/54342daf1a1b5259a877a8cbd5f6673e6d8e562a5b7a2bcef3eb1aa87fea/comfyui_workflow_templates-0.11.144.tar.gz",
-      "hash": "sha256-iKGM/HOxyzxFEKFIfxm4zKRoj8kyl1NwIKwSOIhAoek="
+      "version": "0.11.145",
+      "url": "https://files.pythonhosted.org/packages/8a/b9/805856fd0ad5a3fa0e4ca7abb478887a66013a47e5f1b9cf049c3e94e33c/comfyui_workflow_templates-0.11.145.tar.gz",
+      "hash": "sha256-z0AfSraNdtJa88ltzM4aGJILNt+ti8zGca3+0ijEHLs="
     },
     "comfyui-workflow-templates-core": {
       "type": "PyPi",
       "name": "comfyui-workflow-templates-core",
       "version_upper_bound": null,
-      "version": "0.3.432",
-      "url": "https://files.pythonhosted.org/packages/cd/d0/2a467c7418c2ca34cae33e6f8e5bd8a641ae3724071c315388f95b4d695b/comfyui_workflow_templates_core-0.3.432.tar.gz",
-      "hash": "sha256-ZzKh1e7gxRf0KyGI/snsaPyHdaY+Iz0K428DjzOtsio="
+      "version": "0.3.433",
+      "url": "https://files.pythonhosted.org/packages/f9/df/c5d6428a0689ddf73d06e1509331e4b64a793066d0cd38f12771d407f430/comfyui_workflow_templates_core-0.3.433.tar.gz",
+      "hash": "sha256-6AJJuFaeuAzKWCieWDPpIncIdet4vrPp34O01n58R5k="
     },
     "comfyui-workflow-templates-media-api": {
       "type": "PyPi",

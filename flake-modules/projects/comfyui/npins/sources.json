@@ -43,10 +43,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v0.49.3",
-      "revision": "a75193d3fb7218b5bc53d8be6f2542a6cbcc5def",
-      "url": "https://api.github.com/repos/comfyanonymous/ComfyUI/tarball/refs/tags/v0.49.3",
-      "hash": "sha256-FRKAztStU6F1DsBhuzuigb7neXsKodRKzA5NzV8B8Hg="
+      "version": "v0.50.0",
+      "revision": "908b255d84823bcd8449ce149bdd1ef3706a6490",
+      "url": "https://api.github.com/repos/comfyanonymous/ComfyUI/tarball/refs/tags/v0.50.0",
+      "hash": "sha256-gZmw9PeNw3ciwHGnoBujQWaExzGykNFVaAlV6dIWyY4="
     },
     "comfyui-embedded-docs": {
       "type": "PyPi",

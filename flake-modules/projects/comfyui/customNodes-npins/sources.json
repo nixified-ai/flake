@@ -366,9 +366,9 @@
       },
       "branch": "Main",
       "submodules": false,
-      "revision": "89b820319261868bc590fcd0e4336b18c09cf323",
-      "url": "https://github.com/ltdrdata/ComfyUI-Impact-Pack/archive/89b820319261868bc590fcd0e4336b18c09cf323.tar.gz",
-      "hash": "sha256-2UWizvHIEz3gXxnqNGJM9dgD3M/BSYlju3vSPU8ljaw="
+      "revision": "df1c0dd2168f6d15ca7f8c807796c1e77e9b8bea",
+      "url": "https://github.com/ltdrdata/ComfyUI-Impact-Pack/archive/df1c0dd2168f6d15ca7f8c807796c1e77e9b8bea.tar.gz",
+      "hash": "sha256-aCv3idEza5405l1oPq+kbdz32ZqB84pjVUZlyqL7g1A="
     },
     "comfyui-impact-subpack": {
       "type": "Git",
@@ -496,9 +496,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "51063f76d61af469e964a1d6b812f9099b69e5c3",
-      "url": "https://github.com/chflame163/ComfyUI_LayerStyle/archive/51063f76d61af469e964a1d6b812f9099b69e5c3.tar.gz",
-      "hash": "sha256-TqKfj3/EdI8hM4snKC9DFynId9fxcKKGE+tSxc5so3U="
+      "revision": "58dec1620364b774585d6d2e8b33848c0c86db44",
+      "url": "https://github.com/chflame163/ComfyUI_LayerStyle/archive/58dec1620364b774585d6d2e8b33848c0c86db44.tar.gz",
+      "hash": "sha256-pnM2eI69iZwr24opEixVVYVZqCey0AFumcwdDa9TS00="
     },
     "comfyui-layer-style-advance": {
       "type": "Git",
@@ -509,9 +509,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "c9508b9338fa502e93d142f3f6b8270e04d4af3c",
-      "url": "https://github.com/chflame163/ComfyUI_LayerStyle_Advance/archive/c9508b9338fa502e93d142f3f6b8270e04d4af3c.tar.gz",
-      "hash": "sha256-FUhFB5ki5BTz/SJKxbAsC6VU4gW5NX01yug7wWLW4HQ="
+      "revision": "f83ec4e795bc20a8a8b2fda43bd6688dc850f941",
+      "url": "https://github.com/chflame163/ComfyUI_LayerStyle_Advance/archive/f83ec4e795bc20a8a8b2fda43bd6688dc850f941.tar.gz",
+      "hash": "sha256-RBTAP/+yjbEQz39twWXgDRBm09uFewQC0m/W9ZT7vA0="
     },
     "comfyui-llm-party": {
       "type": "Git",
